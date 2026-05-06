@@ -87,4 +87,10 @@ El prototipo consta de **5 pantallas** (wireframes de baja fidelidad) que repres
 
 ---
 
-## 📁 Estructura del repositorio
+## ✅ Conclusión del prototipo
+
+Este prototipo no funcional cumple con todos los requisitos del caso: permite visualizar el inicio de sesión con Gmail, el monitoreo de temperatura con alarma, el cálculo dinámico del costo de envío según las reglas de negocio, la adición de productos al carrito y el seguimiento del estado del despacho. Aunque no tiene lógica de programación, las pantallas representan fielmente los flujos de trabajo requeridos y sirven como guía para un desarrollo futuro. La documentación en GitHub, con el modelo Canvas en PDF y las imágenes organizadas, facilita la comprensión del proyecto y cumple con los criterios de evaluación de la actividad.
+
+---
+
+
